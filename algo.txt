@@ -30,7 +30,7 @@ Algorithme Permutation
 Constantes
 // pas de constantes
 Variables
-    a , b : entier
+    a , b , temp : entier
 Debut
     a <- 5
     b <- 8
