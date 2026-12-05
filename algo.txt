@@ -58,3 +58,21 @@ Si i a = 0 et b ≠ 0 Alors
     Afficher ("Aucune solution")
 Finsi
 Fin
+
+Exercice 5
+Algorithme Équation-du-second-degré
+Variables
+    a , b , c : entier
+Debut
+    a <- 1
+    b <- -3
+    c <- 2
+    Δ <- b² − 4ac
+si delta > 0 Alors
+    Afficher ("Deux solutions")
+Sinon si delta = 0 Alors
+    Afficher ("Une solution double")
+Sinon
+    Afficher("Aucune solution réelle")
+Finsi
+Fin
