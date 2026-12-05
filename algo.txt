@@ -5,12 +5,12 @@ Algorithme Calcul du ttc
 Constantes
 // pas de constantes
 Variables
-hors_taxe , tva , ttc : entier
+    hors_taxe , tva , ttc : entier
 Debut
-hors_taxe : 100
-tva : 20
-ttc <- hors_taxe * (1 + tva / 100)
-Afficher ("Le prix ttc est : ttc")
+    hors_taxe : 100
+    tva : 20
+    ttc <- hors_taxe * (1 + tva / 100)
+    Afficher ("Le prix ttc est : ttc")
 Fin
 
 Exercie2
@@ -18,11 +18,11 @@ Algorithe Calcul Fahrenheit
 Constantes
 // pas de constantes
 Variables
-celcius , fahrenheit : float
+    celcius , fahrenheit : float
 Debut
-celcius <- 100
-fahrenheit <- c × 9 / 5 + 32
-Afficher (fahrenheit)
+    celcius <- 100
+    fahrenheit <- c × 9 / 5 + 32
+    Afficher (fahrenheit)
 Fin
 
 Exercie3
@@ -30,16 +30,16 @@ Algorithme Permutation
 Constantes
 // pas de constantes
 Variables
-a , b : entier
+    a , b : entier
 Debut
-a <- 5
-b <- 8
-temp <- a
-a <- b
-b <- temp
-Ecrire ("Après permutation : ")
-Ecrire ("a = ", a)
-Ecrire ("b = ", b)
+    a <- 5
+    b <- 8
+    temp <- a
+    a <- b
+    b <- temp
+    Ecrire ("Après permutation : ")
+    Ecrire ("a = ", a)
+    Ecrire ("b = ", b)
 Fin
 
 Exercice 4
