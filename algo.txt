@@ -41,3 +41,20 @@ Ecrire ("Après permutation : ")
 Ecrire ("a = ", a)
 Ecrire ("b = ", b)
 Fin
+
+Exercice 4
+Algorithme Equation-du-premier-degré
+Variables
+    a , b : entier
+Debut
+    a <- 2
+    b <- 6
+    ax + b = 0
+Si a ≠ 0 Alors
+    Afficher (" x = −b / a")
+si  a = 0 et b = 0 Alors
+    Afficher ("Infinité de solutions")
+Si i a = 0 et b ≠ 0 Alors
+    Afficher ("Aucune solution")
+Finsi
+Fin
