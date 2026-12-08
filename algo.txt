@@ -90,3 +90,19 @@ Debut
     perimetre <- 2 * (longueur + largeur)
     Afficher("perimetre est :",perimetre)
 Fin
+
+Exercice7 
+Algorithme Signe-nombre
+Variables :
+    nombre : entier
+Debut
+    Ecrire("saisir nombre :")
+    lire(nombre)
+Si ( nombre > 0) Alors
+    Afficher ("positif")
+Sinon si ( nombre < 0) Alors
+    Afficher ("negatif")
+Sinon 
+    Afficher ("nul")
+Finsi
+Fin
