@@ -76,3 +76,17 @@ Sinon
     Afficher("Aucune solution réelle")
 Finsi
 Fin
+
+Exercice6
+Algorithme Aire_et_perimetre 
+Variables
+    longueur,largeur,aire, perimetre :réelle
+Debut
+    Ecrire("saisir largeur")
+    lire(largeur)
+    Ecrire("saisir longueur")
+    aire <- largeur * longueur
+    Afficher("aire est :", aire)
+    perimetre <- 2 * (longueur + largeur)
+    Afficher("perimetre est :",perimetre)
+Fin
