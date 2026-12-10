@@ -106,3 +106,23 @@ Sinon
     Afficher ("nul")
 Finsi
 Fin
+
+Exercice8
+Algorithme Remise-Commerciale
+Variables :
+    Montant ,Remise, A payer : réelle
+Debut
+    Ecrire ("saisir le Montant d'un chat :")
+    lire ( Montant)
+ si (le Montant > 100 ) Alors
+  Remise <- Montant * 10/100
+
+  sinon 
+  Remise <- 0
+  Finsi
+
+A payer <- Montant - Remise
+ Afficher (" le Montant de remise est:", Remise )
+Afficher  (" le Montant A payer est :", A payer )
+
+Fin
