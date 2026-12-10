@@ -147,3 +147,22 @@ Debut
         Afficher ("obésité")
 Finsi
 Fin
+
+Exercice10
+Algorithme Mention-Etudiant
+Variables : Moyenne, Mention : réelle
+Debut
+    Ecrire ("Donnez la Moyenne sur 20 :")
+    Lire (Moyenne)
+    Si Moyenne < 10 alors
+        Afficher ("Refusé")
+    sinon si 10 <= Moyenne < 12 alors
+        Afficher (" passable")   
+    sinon si 12 <= Moyenne < 14 alors
+        Afficher ("Assez bien ")
+    sinon si 14 <= Moyenne < 16 alors 
+        Afficher (" bien")
+    sinon 
+        Afficher ("très bien")
+    Finsi
+Fin
