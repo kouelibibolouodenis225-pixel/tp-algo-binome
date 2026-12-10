@@ -126,3 +126,24 @@ A payer <- Montant - Remise
 Afficher  (" le Montant A payer est :", A payer )
 
 Fin
+
+Exercice9
+Algorithe Calcul-de-IMC
+Variables : poids, taille, IMC: réelle
+
+Debut
+    Ecrire("saisir le poids (Kg)")
+    Lire (poids )
+    Ecrire("saisir la taille (m)")
+    Lire ( taille)
+    IMC <- poids / taille * taille
+    si IMC < 18,5 Alors
+        Afficher ("maigreur")
+    sinon si 18,5 <= IMC < 25 Alors
+        Afficher ("normal" )
+    sinon si 25 <= IMC < 30 alors 
+        Afficher (" surpoids" )
+    sinon 
+        Afficher ("obésité")
+Finsi
+Fin
