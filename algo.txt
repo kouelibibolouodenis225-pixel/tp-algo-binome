@@ -76,3 +76,93 @@ Sinon
     Afficher("Aucune solution réelle")
 Finsi
 Fin
+
+Exercice6
+Algorithme Aire_et_perimetre 
+Variables
+    longueur,largeur,aire, perimetre :réelle
+Debut
+    Ecrire("saisir largeur")
+    lire(largeur)
+    Ecrire("saisir longueur")
+    aire <- largeur * longueur
+    Afficher("aire est :", aire)
+    perimetre <- 2 * (longueur + largeur)
+    Afficher("perimetre est :",perimetre)
+Fin
+
+Exercice7 
+Algorithme Signe-nombre
+Variables :
+    nombre : entier
+Debut
+    Ecrire("saisir nombre :")
+    lire(nombre)
+Si ( nombre > 0) Alors
+    Afficher ("positif")
+Sinon si ( nombre < 0) Alors
+    Afficher ("negatif")
+Sinon 
+    Afficher ("nul")
+Finsi
+Fin
+
+Exercice8
+Algorithme Remise-Commerciale
+Variables :
+    Montant ,Remise, A payer : réelle
+Debut
+    Ecrire ("saisir le Montant d'un chat :")
+    lire ( Montant)
+ si (le Montant > 100 ) Alors
+  Remise <- Montant * 10/100
+
+  sinon 
+  Remise <- 0
+  Finsi
+
+A payer <- Montant - Remise
+ Afficher (" le Montant de remise est:", Remise )
+Afficher  (" le Montant A payer est :", A payer )
+
+Fin
+
+Exercice9
+Algorithe Calcul-de-IMC
+Variables : poids, taille, IMC: réelle
+
+Debut
+    Ecrire("saisir le poids (Kg)")
+    Lire (poids )
+    Ecrire("saisir la taille (m)")
+    Lire ( taille)
+    IMC <- poids / taille * taille
+    si IMC < 18,5 Alors
+        Afficher ("maigreur")
+    sinon si 18,5 <= IMC < 25 Alors
+        Afficher ("normal" )
+    sinon si 25 <= IMC < 30 alors 
+        Afficher (" surpoids" )
+    sinon 
+        Afficher ("obésité")
+Finsi
+Fin
+
+Exercice10
+Algorithme Mention-Etudiant
+Variables : Moyenne, Mention : réelle
+Debut
+    Ecrire ("Donnez la Moyenne sur 20 :")
+    Lire (Moyenne)
+    Si Moyenne < 10 alors
+        Afficher ("Refusé")
+    sinon si 10 <= Moyenne < 12 alors
+        Afficher (" passable")   
+    sinon si 12 <= Moyenne < 14 alors
+        Afficher ("Assez bien ")
+    sinon si 14 <= Moyenne < 16 alors 
+        Afficher (" bien")
+    sinon 
+        Afficher ("très bien")
+    Finsi
+Fin
