@@ -1,21 +1,19 @@
 Algorithe MoyenneClasse
 Variables
-    n , i , somme : entier
-    moyenne , note1 , note2 : réel
-    nom : chaine
+    n , i : entier
+   somme, moyenne , note : réel
+     somme <-- 0
 Debut
     Ecrire ("Le nombre d'étudiant est : ")
     Lire (n)
-    somme <-- 0
+    
     pour i allant de 1 à n faire
-        Afficher ( i )
-        Ecrire ("Le nom de l'étudiant est : ", i)
-        Lire (nom)
-        Ecrire ("La note1 de l'étudiant est :" nom , note1)
-        Lire (note1)
-        Ecrire ("La note2 de l'étudiant est :" nom , note2)
-        Lire (note2)
-    FinPour
-    moyenne <-- somme / n
-    Lire ("La somme est ", somme)
-Fin
+
+    Ecrire ("Donnez les notes :)
+    lire (note)
+    somme <-- somme + note
+     
+FinPour
+moyenne <-- somme/n 
+Afficher ( "la moyenne classe est :", moyenne)
+Fin 
