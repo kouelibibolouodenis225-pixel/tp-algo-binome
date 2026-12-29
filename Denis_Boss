@@ -1,7 +1,7 @@
 Algorithe MoyenneClasse
 Variables
     n , i : entier
-    moyenne1 , moyenne2 , moyenne_total , moyenne_de_classe : réel
+    note1 , note2 ,moyenne_de_classe : réel
 
 Debut
     
@@ -9,14 +9,14 @@ Debut
     Lire (n)
        
     pour i allant de 1 à n faire
-        Afficher (i)
-        Ecrire ("La moyenne de l'étudiant est : ", i) 
-        Lire (moyenne1)
-        Ecrire("La moyenne de l'étudiant est : ", i)
-        Lire (moyenne2)
-        moyenne_total <-- moyenne1 + moyenne2
+
+        Ecrire ("La moyenne de l'étudiant est : ", i," : ") 
+            Lire (moyenne1)
+        Ecrire("La moyenne de l'étudiant est : ", i," : ")
+            Lire (moyenne2)
+        moyenne <-- note1 + note2 / 2
 
     FinPour
-        moyenne_de_classe <-- moyenne_total / n 
-        Afficher ( "la moyenne de classe est :", moyenne)
+        moyenne_de_classe <-- moyenne / n 
+        Afficher ( "la moyenne de classe est :", moyenne_de_classe)
 Fin 
