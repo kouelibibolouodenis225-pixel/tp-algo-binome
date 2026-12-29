@@ -1,21 +1,22 @@
 Algorithe MoyenneClasse
 Variables
     n , i : entier
-   somme_notes, moyenne , note1 , note2 : réel
+    moyenne1 , moyenne2 , moyenne_total , moyenne_de_classe : réel
 
 Debut
     
     Ecrire ("Le nombre d'étudiant est : ")
     Lire (n)
+       
     pour i allant de 1 à n faire
-         Afficher ( i )
-        Ecrire ("La note1 de l'étudiant est :" i , note1)
-        Lire (note1)
-        Ecrire ("La note2 de l'étudiant est :" i , note2)
-        Lire (note2)
-    somme_notes <-- note1 + note2
-     
+        Afficher (i)
+        Ecrire ("La moyenne de l'étudiant est : ", i) 
+        Lire (moyenne1)
+        Ecrire("La moyenne de l'étudiant est : ", i)
+        Lire (moyenne2)
+        moyenne_total <-- moyenne1 + moyenne2
+
     FinPour
-    moyenne <-- somme_notes / n 
-    Afficher ( "la moyenne de classe est :", moyenne)
+        moyenne_de_classe <-- moyenne_total / n 
+        Afficher ( "la moyenne de classe est :", moyenne)
 Fin 
