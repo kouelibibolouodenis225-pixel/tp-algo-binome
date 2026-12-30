@@ -1,0 +1,17 @@
+Algorithe moyenne_de_classe
+Variables
+    n , i : entier
+    moyenne_de_classe , somme , note : reel
+    
+ somme <-- 0
+ Debut
+    Ecrire (" le nombre d'etudiant est :")
+    Lire ( n)
+    pour i allant de 1 a n faire
+        Ecrire (" donner les notes d'etudiant:")
+        Lire ( note)
+        somme <-- somme + note 
+    FinPour
+        moyenne_de_classe <-- somme /n
+        affiche (" la moyenne de classe est ", moyenne_de_classe)
+    Fin
